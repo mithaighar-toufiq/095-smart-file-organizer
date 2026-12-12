@@ -1,0 +1,27 @@
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#eef1f4;color:#1e2a33}
+header{background:#175676;color:#fff;padding:18px 20px;display:flex;gap:14px;align-items:center}
+header svg{width:46px;height:46px}header h1{margin:0;font-size:25px}
+header p{margin:2px 0 0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+main{max-width:960px;margin:0 auto;padding:22px 16px 30px}
+.warn{background:#fff4d6;border:1.5px solid #e0a800;border-radius:8px;padding:14px 16px;line-height:1.55;font-size:15px;margin-bottom:18px}
+.drop{border:2.5px dashed #7fa8bd;background:#fff;border-radius:10px;padding:36px 20px;text-align:center;cursor:pointer}
+.drop.over{border-color:#175676;background:#e3eef5}
+.drop b{font-size:19px;color:#175676}.drop p{color:#667;margin:8px 0 0;line-height:1.5}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}
+.stat{background:#fff;border:1px solid #d5dde3;border-radius:8px;padding:16px;text-align:center}
+.stat .n{font-size:28px;font-weight:bold;color:#175676}.stat .l{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#778;margin-top:3px}
+.folder{background:#fff;border:1px solid #d5dde3;border-radius:8px;margin-bottom:14px;overflow:hidden}
+.folder h3{margin:0;padding:13px 16px;background:#e3eef5;color:#175676;font-size:16px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.folder h3 span{color:#557;font-weight:normal;font-size:14px}
+.folder ul{list-style:none;margin:0;padding:6px 16px 12px}
+.folder li{display:flex;justify-content:space-between;gap:14px;padding:6px 0;border-bottom:1px solid #eef1f4;font-size:14px;word-break:break-all}
+.folder li span{color:#778;white-space:nowrap}
+.bar{height:8px;background:#e3eef5;border-radius:4px;margin:0 16px 12px;overflow:hidden}
+.bar i{display:block;height:100%;background:#2e86ab}
+.dup{background:#fdecec;border:1.5px solid #d98a8a;border-radius:8px;padding:16px;margin-bottom:14px;line-height:1.6}
+.dup h3{margin:0 0 8px;color:#8c2b2b}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.actions button{padding:12px 20px;border-radius:7px;border:1.5px solid #175676;background:#175676;color:#fff;font-weight:bold;font-size:15px;cursor:pointer}
+.actions button.ghost{background:#fff;color:#175676}.actions button:disabled{opacity:.45;cursor:not-allowed}
+.msg{min-height:20px;color:#8c2b2b;margin-top:10px}
+footer{text-align:center;padding:20px;color:#778;font-size:13px}
